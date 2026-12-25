@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOVA 2027</title>
+<meta name="claude:search" content="MOVA 2027 بلانر صحي رقمي عربي تفاعلي للجوال. يتابع الرياضة والتغذية والماء والعادات والأهداف واليوميات. Arabic wellness planner and habit tracker.">
+<meta name="theme-color" content="#faf5ec">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#fdfcf8;--ink:#24281b;--sage:#8d9b66;--deep:#4a562b;--beige:#ddd5c0;--soft:#eef0e2;--mute:#565c47;--card:var(--bg);--rose:var(--soft)}
+*{box-sizing:border-box;font-family:system-ui,'Noto Naskh Arabic',sans-serif}
+html{font-size:18px}body{margin:0;background:var(--bg);color:var(--ink);font-weight:400;line-height:1.8}
+main{max-width:480px;margin:auto;padding:20px 24px 110px}
+header{text-align:center;font-size:.8rem;padding:8px 0 20px}header b{display:block;direction:ltr;font:400 2.2rem Georgia,serif;letter-spacing:.3em;color:var(--deep)}
+header.sm{font-size:0;padding:0 0 8px}header.sm b{font-size:1.1rem}
+h2{font-size:1rem;font-weight:500;color:var(--deep);margin:0 0 12px}
+section{margin-top:32px}section section{margin-top:20px}
+details{border-bottom:1px solid var(--beige);padding:10px 0}details+section{margin-top:28px}
+summary{min-height:36px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--deep)}summary::after{content:'+';opacity:.6}details[open]>summary::after{content:'−'}details[open]{padding-bottom:18px}
+.row{display:flex;gap:10px;align-items:center}.row>.g{flex:1;min-width:0}.wrap{flex-wrap:wrap}
+button,input,textarea{min-height:42px;font-size:.95rem;color:inherit;background:transparent;border:0;border-bottom:1px solid var(--beige);border-radius:0;padding:6px 2px}
+input,textarea{width:100%;margin-bottom:10px}.row input{margin:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{color:inherit;opacity:.5}
+button{cursor:pointer;border:0;border-radius:20px;padding:6px 14px;background:var(--soft)}button.on{background:var(--deep);color:var(--bg)}
+[data-del],[data-go]{background:none;padding:6px 10px;min-width:40px}
+#when{position:relative;font-size:.9rem}#jump{position:absolute;inset:0;opacity:0;margin:0}[data-today]{background:none;text-decoration:underline;font-size:.8rem}
+input[type=checkbox]{width:22px;min-width:22px;height:22px;min-height:0;accent-color:var(--deep)}input[type=range]{accent-color:var(--deep);border:0}
+.item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}.item .t{flex:1 1 60%;width:0;margin:0}.item :checked+.t{text-decoration:line-through;opacity:.5}
+.bar{height:4px;background:var(--beige);border-radius:4px;overflow:hidden;margin:4px 0 14px}.bar i{display:block;height:100%;background:var(--sage)}
+.ring{width:170px;height:170px;margin:auto;border-radius:50%;display:grid;place-content:center;font:400 2.4rem Georgia,serif;background:radial-gradient(var(--bg) 67%,transparent 68%),conic-gradient(var(--sage) calc(var(--p)*1%),var(--beige) 0)}
+.big{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:54px;padding:0;background:none;border-bottom:1px solid var(--beige);border-radius:0;text-align:start}.big small{opacity:.65}
+.tiles{margin-top:28px}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;background:var(--bg);border-top:1px solid var(--beige);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;min-width:0;background:none;padding:4px 0;font-size:.78rem;opacity:.6}nav button.on{background:var(--soft);color:var(--deep);opacity:1}
+.nv{width:100%;font-size:.8rem;border:0;padding:0}.nv input{min-width:0}img{width:100%;border-radius:12px}svg{width:100%;height:auto}.cols{display:flex;align-items:flex-end;gap:3px;height:120px}.cols div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-size:.6rem;white-space:nowrap}.cols i{display:block;background:var(--sage);border-radius:3px 3px 0 0}
+.fade{animation:f .5s}@keyframes f{from{opacity:0}}
+#warn{display:none;background:var(--soft);padding:10px;border-radius:12px}small{opacity:.7}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+section{margin-top:44px}section section{margin-top:28px}details{padding:16px 0}
+.row{gap:12px}.item{gap:12px;margin-bottom:18px}.wrap{row-gap:12px}
+button,input,textarea,summary{min-height:48px;font-size:1rem}button{padding:8px 18px}
+[data-del],[data-go]{min-width:48px;font-size:1.4rem;padding:4px 8px}
+input[type=checkbox]{width:28px;min-width:28px;height:28px;min-height:0}
+input::placeholder,textarea::placeholder{opacity:1;color:var(--mute)}
+small,.big small,summary::after{opacity:1;color:var(--mute)}small{font-size:.85rem}
+header{font-size:.9rem}header.sm{font-size:0}#when{font-size:1rem}[data-today]{font-size:.9rem}
+.big{min-height:64px}.nv{font-size:.9rem}.cols div{font-size:.7rem}
+nav button{opacity:1;color:var(--mute);font-size:.85rem;min-height:52px}nav button.on{color:var(--deep);font-weight:700}
+button.on{color:#fff}
+#toast{position:fixed;bottom:84px;inset-inline:0;text-align:center;font-size:.85rem;color:var(--deep);pointer-events:none}#back{margin-bottom:8px}
+:root{--bg:#faf5ec;--ink:#2c2f27;--sage:#94a78c;--deep:#4d6147;--beige:#e4d8c8;--soft:#f3e3e0;--rose:#c9979b;--mute:#5d5e52}
+header b{color:var(--deep)}header::after{content:'';display:block;width:40px;height:2px;background:var(--rose);margin:4px auto 0}
+nav button.on{background:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<header><b>MOVA</b>2027 – رحلتك نحو حياة صحية متوازنة</header>
+<p id="warn"></p>
+<button id="back" data-tab="0">→ الرئيسية</button>
+<div class="row" style="margin-top:10px"><button data-go="-1" aria-label="السابق">›</button><div class="g" style="text-align:center;position:relative"><div id="when"></div><input type="date" id="jump" min="2027-01-01" max="2027-12-31" aria-label="اختيار تاريخ"></div><button data-go="1" aria-label="التالي">‹</button></div>
+<div style="text-align:center"><button data-today>العودة لليوم</button></div>
+<div id="view"></div>
+</main>
+<nav id="nav"></nav>
+<div id="toast" role="status"></div>
+<script>
+const KEY='mova2027';
+const TPL={sport:[{t:'تمارين الإطالة',x:'مرونة',n:10},{t:'تمارين المقاومة',x:'قوة',n:20}],habits:[{t:'قراءة 10 صفحات'},{t:'النوم قبل 11'}],care:[{t:'العناية بالبشرة'},{t:'10 دقائق هدوء'}],nhab:[{t:'خضار أو فاكهة اليوم'},{t:'تقليل السكر'}]};
+let S={p:{},tpl:TPL},ok=true,tab=0,day=new Date(),shown;
+const warn=m=>{const w=document.getElementById('warn');w.textContent=m;w.style.display='block'};
+const db=new Promise(res=>{try{const r=indexedDB.open(KEY,1);r.onupgradeneeded=()=>r.result.createObjectStore('s');r.onsuccess=()=>res(r.result);r.onerror=()=>res(null);setTimeout(()=>res(null),2000)}catch(e){res(null)}});
+const idb=async v=>{const d=await db;if(!d)return null;return new Promise(res=>{try{const t=d.transaction('s',v?'readwrite':'readonly'),o=t.objectStore('s');if(v){o.put(v,'S');t.oncomplete=()=>res(true);t.onerror=t.onabort=()=>res(null)}else{const q=o.get('S');q.onsuccess=()=>res(q.result||null);q.onerror=()=>res(null)}}catch(e){res(null)}})};
+let timer;
+function save(){S.ts=Date.now();const raw=JSON.stringify(S);let ls=true;try{localStorage.setItem(KEY,raw)}catch(e){ls=false}
+idb(JSON.parse(raw)).then(x=>{const t=document.getElementById('toast');if(ls||x){document.getElementById('warn').style.display='none';t.textContent='تم الحفظ ✓'}else{t.textContent='';warn('لم يتم الحفظ. انسخي بياناتك من «المزيد» قبل إغلاق الصفحة.')}clearTimeout(timer);timer=setTimeout(()=>t.textContent='',1500)})}
+async function boot(){let a=null;try{const r=localStorage.getItem(KEY);if(r){a=JSON.parse(r);if(!localStorage.getItem(KEY+'_before'))localStorage.setItem(KEY+'_before',r)}}catch(e){try{localStorage.setItem(KEY+'_bad',localStorage.getItem(KEY))}catch(x){}}
+const b=await idb();const n=b&&(!a||(b.ts||0)>(a.ts||0))?b:a;if(n?.p&&n.tpl)S=n;S.tpl.nhab??=TPL.nhab;try{navigator.storage?.persist?.()}catch(e){}draw()}
+addEventListener('storage',e=>{if(e.key===KEY&&e.newValue){S=JSON.parse(e.newValue);draw()}});
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmt=(d,o)=>d.toLocaleDateString('ar-AE',o);
+const DK=(d=day)=>iso(d),WK=()=>'w'+iso(add(day,-day.getDay())),MK=()=>'m'+iso(day).slice(0,7);
+const in27=d=>d.getFullYear()===2027,clamp=d=>d.getFullYear()<2027?new Date(2027,0,1,12):d.getFullYear()>2027?new Date(2027,11,31,12):d;
+const wk=()=>week().filter(in27);
+const week=()=>[...Array(7)].map((_,i)=>add(day,i-day.getDay()));
+const val=(k,f)=>S.p[k]?.v?.[f]??'';
+const wd=k=>new Date(k+'T12:00').getDay(),isDay=k=>/^\d/.test(k);
+const base=(k,l)=>l==='sport'&&isDay(k)?S.p['plan'+wd(k)]?.L?.sport??S.tpl.sport:S.tpl[l];
+const isRest=k=>(val(k,'rest')||val('plan'+wd(k),'rest'))==='يوم راحة';
+const items=(k,l)=>S.p[k]?.L?.[l]??(l.startsWith('m_')&&val(k,l[2]).trim()?[{t:val(k,l[2])}]:null)??(base(k,l)||[]).map(x=>({...x,on:false}));
+const rec=k=>S.p[k]??={L:{},v:{}};
+const set=(k,f,v)=>{rec(k).v[f]=v;save()};
+function change(k,l,fn){const a=items(k,l);fn(a);rec(k).L[l]=a;if(S.tpl[l]&&l!=='sport')S.tpl[l]=a.map(x=>({...x,on:false}));save()}
+const card=(h,b)=>`<section><h2>${h}</h2>${b}</section>`;
+const bar=p=>`<div class="bar"><i style="width:${Math.min(p,100)}%"></i></div>`;
+const at=(k,f)=>`data-k="${k}" data-f="${f}"`;
+const input=(k,f,ph,type='text')=>`<input type="${type}" ${at(k,f)} value="${esc(val(k,f))}" placeholder="${ph}" aria-label="${ph}">`;
+const area=(k,f,ph)=>`<textarea rows="3" ${at(k,f)} placeholder="${ph}" aria-label="${ph}">${esc(val(k,f))}</textarea>`;
+function list(k,l,title,mode){return card(title,items(k,l).map((x,i)=>{const d=`data-k="${k}" data-l="${l}" data-i="${i}"`;
+return `<div class="item">${mode==='plan'?'':mode==='meal'?'':`<input type="checkbox" ${d} data-p="on" ${x.on?'checked':''} aria-label="منجز">`}<input class="t" ${d} data-p="t" value="${esc(x.t)}" aria-label="النص"><button ${d} data-del aria-label="حذف">×</button>${mode==='sport'||mode==='plan'?`<input class="g" style="flex:1 1 40%;width:40%" ${d} data-p="x" value="${esc(x.x)}" placeholder="النوع"><input style="width:80px" type="number" min="0" ${d} data-p="n" value="${esc(x.n||0)}" aria-label="المدة"><small>دقيقة</small>`:''}${mode==='meal'?`<details class="nv" ${NV.some(([f])=>x[f])?'open':''}><summary>السعرات والعناصر (اختياري)</summary><div class="row">${NV.map(([f,n])=>`<input type="number" min="0" ${d} data-p="${f}" value="${esc(x[f])}" placeholder="${n}" aria-label="${n}">`).join('')}</div></details>`:''}${mode==='goal'?`<input type="range" step="5" ${d} data-p="n" value="${esc(x.n||0)}" aria-label="نسبة التحقيق"><small>${+x.n||0}%</small>`:''}</div>`}).join('')+`<div class="row"><input class="g" placeholder="إضافة جديدة…" data-draft="${k}|${l}" value="${esc(S.draft?.[k+'|'+l]||'')}"><button data-add="${l}" data-k="${k}">＋ إضافة</button></div>`)}
+function stats(d){const k=DK(d),rest=isRest(k),a=[...(rest?[]:['sport']),'habits','care','nhab','tasks'].flatMap(l=>items(k,l)),done=a.filter(x=>x.on),w=+val(k,'water')||0;
+const nh=items(k,'nhab');return{rest,done,total:a.length,w,meals:['b','l','d','s'].filter(f=>filled(k,f)).length,food:(nh.filter(x=>x.on).length+['b','l','d'].filter(f=>filled(k,f)).length)/(nh.length+3),p:Math.round((done.length+Math.min(w/8,1))/(a.length+1)*100),min:items(k,'sport').filter(x=>x.on).reduce((s,x)=>s+(+x.n||0),+val(k,'walk')||0)}}
+const chart=(f,max,unit)=>wk().map(d=>{const v=stats(d)[f];return `<div class="row"><small style="width:64px">${fmt(d,{weekday:'long'})}</small><div class="g">${bar(v/max*100)}</div><small style="width:52px">${v}${unit}</small></div>`}).join('');
+const mins=()=>chart('min',60,' د')+`<small>مجموع الخطوات: ${wk().reduce((s,d)=>s+(+val(DK(d),'steps')||0),0)}</small>`;
+const NV=[['kcal','سعرات'],['pr','بروتين'],['cb','كارب'],['ft','دهون']],MS=[['kg','الوزن (كجم)'],['waist','الخصر (سم)'],['hip','الأرداف (سم)'],['chest','الصدر (سم)'],['thigh','الفخذ (سم)']];
+const meal=k=>Object.keys({b:1,l:1,d:1,s:1}).flatMap(f=>items(k,'m_'+f)).filter(x=>x.t.trim());
+const sum=(a,f)=>Math.round(a.reduce((t,x)=>t+(+x[f]||0),0));
+const totals=ds=>{const a=ds.flatMap(k=>meal(k));return `عدد الأصناف: <b>${a.length}</b><br>`+NV.map(([f,n])=>`${n}: <b>${sum(a,f)||'—'}</b>`).join(' · ')};
+const CORE=[['شرب المياه',(k,s)=>s.w>=8],['النوم',k=>+val(k,'sleep')>0],['الحركة',(k,s)=>s.min>0],['الالتزام بالتغذية',k=>items(k,'nhab').some(x=>x.on)],['العناية بالنفس',k=>items(k,'care').some(x=>x.on)]];
+const core=()=>{const k=DK(),s=stats(day);return CORE.map(([n,f])=>[n,f(k,s)])};
+function weight(ds){const p=ds.map(iso).filter(k=>+val(k,'kg')>0).map(k=>[k,+val(k,'kg')]);if(!p.length)return '<small>سجّلي الوزن ليظهر الرسم.</small>';
+const v=p.map(x=>x[1]),lo=Math.min(...v),r=Math.max(...v)-lo||1,pt=p.map((x,i)=>[p.length>1?290-i*280/(p.length-1):150,90-(x[1]-lo)/r*70]);
+return `<svg viewBox="0 0 300 105" role="img" aria-label="رسم الوزن"><polyline fill="none" stroke="var(--sage)" stroke-width="3" points="${pt.join(' ')}"/>${pt.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="var(--deep)"/>`).join('')}</svg><small>من ${v[0]} إلى ${v.at(-1)} كجم</small>`}
+function compare(){const keys=Object.keys(S.p).filter(k=>k.startsWith('2027-')).sort();return MS.map(([f,n])=>{const a=keys.filter(k=>+val(k,f)>0);if(!a.length)return'';const x=+val(a[0],f),y=+val(a.at(-1),f),d=+(y-x).toFixed(1);return `<p>${n}: ${x} ← ${y} <b>(${d>0?'+':''}${d})</b><br><small>${a[0]} – ${a.at(-1)}</small></p>`}).join('')||'<small>لا توجد قياسات بعد.</small>'}
+const MEALS={b:'الفطار',l:'الغداء',d:'العشاء',s:'وجبة خفيفة'};
+const meals=k=>Object.entries(MEALS).map(([f,n])=>list(k,'m_'+f,n,'meal')).join('');
+const filled=(k,f)=>items(k,'m_'+f).some(x=>x.t.trim());
+const choose=(k,f,a,cur=val(k,f))=>`<div class="row wrap">${a.map(o=>`<button class="${cur===o?'on':''}" ${at(k,f)} data-v="${o}">${o}</button>`).join('')}</div>`;
+const MSG=['خطوة صغيرة اليوم تصنع فرقًا كبيرًا.','قوتك تُبنى يومًا بعد يوم.','الاستمرار أهم من الكمال.','ابدئي بما تستطيعين.','أنتِ أولوية.','جسمك يستحق لطفك.','الراحة جزء من التقدم.','اختاري نفسك اليوم.','كل بداية جديدة تُحسب.','أنتِ أقوى مما تظنين.','تقدم هادئ خير من توقف.','اشربي ماءك وابتسمي.','التزامك اليوم هدية لغدك.','افخري بخطوتك.'];
+const go=(t,h,sub,c='')=>`<button class="big ${c}" data-tab="${t}">${h}<small>${sub}</small></button>`;
+const water=(k,w)=>card('الماء',`<div class="row"><button data-w="-1">−</button><div class="g" style="text-align:center">${w} من 8 أكواب${bar(w/8*100)}</div><button data-w="1">＋ كوب</button></div>`);
+const TABS={0:['🏠','الرئيسية'],2:['🥗','التغذية'],1:['🏃‍♀️','الرياضة'],4:['📊','التقدم'],8:['☰','المزيد'],9:['','الماء']};
+const VIEWS=[
+k=>{const s=stats(day),h=core();return `<section aria-label="إنجاز اليوم"><div class="ring" style="--p:${s.p}">${s.p}%</div><p style="text-align:center">${MSG[Math.floor(Date.parse(k)/864e5)%MSG.length]}</p></section><div class="tiles">`+go(2,'التغذية',`${s.meals} من 4 وجبات`)+go(1,'الرياضة',s.rest?'يوم راحة':`${s.min} دقيقة`)+go(9,'الماء',`${s.w} من 8`)+go(10,'التقدم','الوزن والقياسات')+go(7,'My MOVA Journey','أهدافي ورحلتي')+go(4,'التقييم','أسبوعي وشهري')+go(3,'العادات والمهام',`${h.filter(a=>a[1]).length} من ${h.length}`)+'</div>'},
+k=>card('نوع اليوم',choose(k,'rest',['يوم تمرين','يوم راحة'],isRest(k)?'يوم راحة':'يوم تمرين')+'<p>مستوى النشاط</p>'+choose(k,'level',['خفيف','متوسط','عالي']))+list(k,'sport','تمارين اليوم','sport')+`<details id="sched"><summary>جدول تماريني الأسبوعي</summary>${week().map(d=>{const p='plan'+d.getDay();return `<h2>${fmt(d,{weekday:'long'})}</h2>${choose(p,'rest',['يوم تمرين','يوم راحة'],val(p,'rest')||'يوم تمرين')}${list(p,'sport','تمارين اليوم المعتادة','plan')}`}).join('')}<small>يظهر الجدول في الأيام التي لم تعدّلي تمارينها.</small></details>`+card('ملاحظاتي وتطوري بعد التمرين',area(k,'fitnote','الأوزان، التكرارات، إحساسي…'))+card('المشي',input(k,'steps','عدد الخطوات','number')+input(k,'walk','دقائق المشي','number'))+card('نشاط الأسبوع (دقائق)',`<div id="mins">${mins()}</div>`),
+k=>card('وجبات اليوم',meals(k))+card('إجمالي اليوم',`<div id="tot">${totals([k])}</div>`)+list(k,'nhab','التزامي الغذائي')+card('ملاحظات الطعام',area(k,'food','كيف كان أكلك؟'))+`<details id="plan"><summary>تخطيط وجبات الأسبوع</summary>${wk().map(d=>`<h2>${fmt(d,{weekday:'long',day:'numeric'})}</h2>${meals(DK(d))}`).join('')}</details>`,
+k=>card('عاداتي الأساسية',core().map(([n,a])=>`<p>${a?'✅':'⬜'} ${n}</p>`).join('')+'<small>تتحدّث تلقائيًا من تسجيلك اليومي.</small>')+list(k,'tasks','مهام اليوم')+list(k,'habits','عادات أضيفها')+list(k,'care','العناية بنفسي')+card('النوم',input(k,'sleep','عدد ساعات النوم','number'))+card('مزاجي اليوم',choose(k,'mood',['😄 سعيدة','😌 هادئة','😐 عادية','😔 متعبة','😣 متوترة'])),
+()=>{const w=WK(),ds=period(),keys=ds.map(iso),x=ds.map(stats),act=x.filter(v=>!v.rest),g=items(w,'wgoals'),pc=(a,f)=>Math.round(a.reduce((t,v)=>t+f(v),0)/(a.length||1)*100);
+const rows=[['نسبة الالتزام العامة',pc(x,v=>v.p/100)],['التغذية',pc(x,v=>v.food)],['الرياضة',pc(act,v=>v.min>0?1:0)],['الماء',pc(x,v=>Math.min(v.w/8,1))]];
+const habits=[...CORE.map(([n,f])=>[n,keys.filter((k,i)=>f(k,x[i])).length]),...[...new Set(keys.flatMap(k=>items(k,'habits').map(h=>h.t)))].map(t=>[esc(t),keys.filter(k=>items(k,'habits').some(h=>h.t===t&&h.on)).length])];
+const all=(k,f)=>keys.reduce((t,d)=>t+(+val(d,f)||0),0);
+return `<div class="row" style="margin-top:12px">${['أسبوعي','شهري','سنوي'].map((t,i)=>`<button class="g ${i===mode?'on':''}" data-mode="${i}">${t}</button>`).join('')}</div>`
++card('ملخص الفترة',x.length?rows.map(([t,p])=>`${t}: <b>${p}%</b>${bar(p)}`).join('')+`<small>${x.length} يوم · أيام الراحة: ${x.length-act.length}</small>`:'<small>لا توجد بيانات لهذه الفترة بعد.</small>')
++card('تطور الإنجاز',graph(ds))
++card('ملخص التغذية والرياضة والمياه',`<p>${totals(keys)}</p><p>أيام التمرين: <b>${x.filter(v=>v.min>0).length}</b> · دقائق الحركة: <b>${x.reduce((t,v)=>t+v.min,0)}</b> · الخطوات: <b>${all(0,'steps')}</b></p><p>أكواب الماء: <b>${all(0,'water')}</b></p>`)
++card('العادات',x.length?habits.map(([n,c])=>`<p>${n}: <b>${c}</b> من ${x.length} يوم</p>`).join(''):'<small>لا توجد بيانات بعد.</small>')
++(mode?'':list(w,'wgoals','أهداف هذا الأسبوع')+card('ما أنجزته',[...new Set(x.flatMap(v=>v.done.map(i=>i.t)))].map(t=>`✓ ${esc(t)}`).join('<br>')||'<small>أنجزي أول نشاط ليظهر هنا.</small>')+card('ملاحظاتي وأهدافي',choose(w,'rate',['⭐','⭐⭐','⭐⭐⭐','⭐⭐⭐⭐','⭐⭐⭐⭐⭐'])+area(w,'better','ملاحظات هذا الأسبوع وما أريد تحسينه')+area(w,'next','أهدافي للأسبوع الجديد')))},
+()=>{const m=MK(),g=items(m,'mgoals'),p=Math.round(g.reduce((s,x)=>s+(x.on?100:+x.n||0),0)/(g.length||1));return card('تحقيق أهداف الشهر',`<div class="ring" style="--p:${p}">${p}%</div>`)+list(m,'mgoals','أهدافي الصحية','goal')+card('إنجازاتي الشخصية',area(m,'wins','أنا فخورة بأنني…'))},
+k=>card('يومياتي',area(k,'journal','اكتبي عن يومك…'))+card('أفكاري ومشاعري',area(k,'ideas','ما الذي يدور في بالك؟'))+list('g','remind','تذكيرات وملاحظات'),
+()=>card('My MOVA Journey',[['goal','هدفي من السنة'],['why','لماذا بدأت رحلتي؟'],['wins','إنجازاتي الصغيرة'],['improve','أشياء أريد تحسينها'],['letter','رسالة لنفسي في نهاية 2027']].map(([f,t])=>`<label><b>${t}</b>${area('journey',f,'اكتبي هنا…')}</label>`).join(''))+go(5,'أهداف الشهر','أهدافي وإنجازاتي')+go(6,'ملاحظاتي','اليوميات والتذكيرات'),
+()=>go(10,'التقدم','الوزن والقياسات والصور')+go(4,'التقييم الأسبوعي والشهري','نتائجي')+go(7,'My MOVA Journey','أهدافي وملاحظاتي')+go(3,'العادات والمهام','العادات والنوم والمزاج')+card('النسخة الاحتياطية',`<small>اعرضي بياناتك وانسخيها واحفظيها في مكان آمن. للاسترجاع الصقيها هنا.</small><textarea id="bk" rows="3" aria-label="النسخة الاحتياطية"></textarea><div class="row"><button class="g" data-export>نسخ بياناتي</button><button class="g" data-import>استرجاع</button></div><button data-save>حفظ النسخة كملف</button><label>أو اختاري ملف النسخة ثم اضغطي استرجاع<input type="file" id="bkf" accept=".json,.txt,application/json,text/plain"></label><p role="status" id="st">${msg}</p>`)
+,k=>water(k,stats(day).w),
+()=>`<div class="row" style="margin-top:12px">${['أسبوعي','شهري','سنوي'].map((t,i)=>`<button class="g ${i===mode?'on':''}" data-mode="${i}">${t}</button>`).join('')}</div>`+card('الوزن',`<div id="wg">${weight(range())}</div>`)+card('مقارنة القياسات (أول وآخر تسجيل)',`<div id="cmp">${compare()}</div>`)
++card('تسجيل الوزن والقياسات (اختياري)',`<small>بتاريخ ${DK()}</small>`+MS.map(([f,n])=>input(DK(),f,n,'number')).join(''))
++card('صور التقدم (اختياري)',`<input type="file" accept="image/*" id="photo" aria-label="إضافة صورة"><small>حتى 12 صورة، تُحفظ على جهازك.</small><div class="tiles">${(S.ph||[]).map((p,i)=>`<div><img src="${esc(p.src)}" alt="صورة تقدم"><small>${esc(p.d)}</small> <button data-ph="${i}">حذف</button></div>`).join('')}</div>`)
+
+];
+let mode=0,sure=false,msg='';
+function graph(ds){const col=(p,t)=>`<div>${p===null?'':`${mode===1?'':p+'%'}<i style="height:${p*.75}%"></i>`}<span>${t}</span></div>`,keys=ds.map(iso),
+one=d=>keys.includes(iso(d))?stats(d).p:null;let c;
+if(mode===2)c=[...Array(12)].map((_,m)=>{const x=ds.filter(d=>d.getMonth()===m);return col(x.length?Math.round(x.reduce((t,d)=>t+stats(d).p,0)/x.length):null,m+1)});
+else if(mode===1)c=[...Array(new Date(day.getFullYear(),day.getMonth()+1,0).getDate())].map((_,i)=>col(one(new Date(day.getFullYear(),day.getMonth(),i+1,12)),(i+1)%5?'':i+1));
+else c=week().map(d=>col(one(d),fmt(d,{weekday:'narrow'})));
+return `<div class="cols">${c.join('')}</div>`}
+function range(){if(mode===0)return wk();const m=mode===1?day.getMonth():0,a=[];for(let d=new Date(2027,m,1,12);in27(d)&&(mode===2||d.getMonth()===m);d=add(d,1))a.push(d);return a}
+const active=k=>{const s=stats(new Date(k+'T12:00')),t=iso(new Date());return s.done.length||s.w||s.min||+val(k,'steps')||+val(k,'sleep')||(s.meals&&(t<'2027'||k<=t))};
+function counted(days){const a=Object.keys(S.p).filter(k=>k.startsWith('2027-')&&active(k)).sort();if(!a.length)return[];const t=iso(new Date()),end=t.startsWith('2027')&&t>a.at(-1)?t:a.at(-1);return days.filter(d=>iso(d)>=a[0]&&iso(d)<=end)}
+function period(){return counted(range())}
+function draw(){
+day=clamp(day);
+const open=[...$('view').querySelectorAll('details[id][open]')].map(e=>e.id),w=wk();
+$('when').textContent=(tab===4||tab===10)&&!mode?`${fmt(w[0],{day:'numeric',month:'short'})} – ${fmt(w.at(-1),{day:'numeric',month:'short',year:'numeric'})}`:(tab===4||tab===10)&&mode===2?fmt(day,{year:'numeric'}):tab===5||(tab===4||tab===10)?fmt(day,{month:'long',year:'numeric'}):fmt(day,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+$('jump').value=iso(day);
+$('when').closest('.row').style.display=tab===7||tab===8?'none':'flex';
+document.querySelector('[data-today]').style.display=tab===7||tab===8||!in27(new Date())||iso(day)===iso(new Date())?'none':'';
+$('back').style.display=tab?'':'none';
+document.querySelector('header').className=tab?'sm':'';
+
+$('view').innerHTML=VIEWS[tab](DK());
+const keep=[9,2,1,2,1,2,1,9,0,9,3][tab];
+[...$('view').querySelectorAll(':scope>section')].slice(keep).forEach(c=>{const h=c.querySelector('h2'),d=document.createElement('details');d.id=tab+h.textContent;d.innerHTML=`<summary>${esc(h.textContent)}</summary>`;h.remove();d.append(...c.childNodes);c.replaceWith(d)});
+$('view').className=shown===tab?'':'fade';shown=tab;
+for(const id of open)if($(id))$(id).open=true;
+$('nav').innerHTML=[0,2,1,9,8].map(x=>{const[i,n]=TABS[x];return `<button data-tab="${x}" class="${x===tab||(x===8&&[3,4,5,6,7,10].includes(tab))?'on':''}">${n}</button>`}).join('');
+}
+document.addEventListener('click',e=>{if(e.target.id==='jump')try{e.target.showPicker()}catch(x){}
+const b=e.target.closest('button');if(!b)return;const q=b.dataset;
+if(q.tab){msg='';sure=false;tab=+q.tab;scrollTo(0,0)}
+else if(q.mode){mode=+q.mode}
+else if('ph'in q){if(b.textContent==='حذف'){b.textContent='تأكيد الحذف';return}S.ph.splice(+q.ph,1);save()}
+else if('save'in q){saveFile(`MOVA-backup-${iso(new Date())}.json`,JSON.stringify(S));return}
+else if('export'in q){$('bk').value=JSON.stringify(S);$('bk').select();navigator.clipboard?.writeText($('bk').value).then(()=>$('st').textContent='تم النسخ ✓ الصقيها في مكان آمن.').catch(()=>$('st').textContent='انسخي النص المحدد يدويًا.');return}
+else if('import'in q){let d;try{d=JSON.parse($('bk').value)}catch(e){}
+if(!d?.p||!d?.tpl){b.textContent='النص غير صالح';return}
+if(!sure){sure=true;b.textContent='سيستبدل بياناتك، اضغطي للتأكيد';return}
+S=d;S.tpl.nhab??=TPL.nhab;sure=false;save();msg='تم استرجاع بياناتك ✓'}
+else if(q.go){const n=+q.go;if((tab===4||tab===10)&&mode===2)day=new Date(day.getFullYear()+n,0,1,12);else if(tab===5||((tab===4||tab===10)&&mode===1))day=new Date(day.getFullYear(),day.getMonth()+n,1);else day=add(day,(tab===4||tab===10)?7*n:n)}
+else if('today'in q)day=new Date();
+else if(q.w)set(DK(),'water',Math.max(0,(+val(DK(),'water')||0)+ +q.w));
+else if(q.v)set(q.k,q.f,q.v);
+else if(q.add){const t=b.previousElementSibling.value.trim();if(!t)return;delete S.draft?.[q.k+'|'+q.add];change(q.k,q.add,a=>a.push({t,on:false,n:0,x:''}))}
+else if('del'in q)change(q.k,q.l,a=>a.splice(+q.i,1));
+draw()});
+document.addEventListener('input',e=>{const t=e.target,q=t.dataset;
+if(q.draft){(S.draft??={})[q.draft]=t.value;save()}
+else if(q.f)set(q.k,q.f,t.value);
+else if(q.p&&t.type!=='checkbox')change(q.k,q.l,a=>a[q.i][q.p]=t.value)});
+document.addEventListener('input',()=>{const f=(id,h)=>{const e=$(id);if(e)e.innerHTML=h()};f('mins',mins);f('tot',()=>totals([DK()]));f('wg',()=>weight(range()));f('cmp',compare)});
+document.addEventListener('change',e=>{const t=e.target,q=t.dataset;
+if(t.id==='jump'&&t.value){day=new Date(t.value+'T12:00');draw()}
+else if(t.type==='checkbox'){change(q.k,q.l,a=>a[q.i].on=t.checked);draw()}
+else if(t.type==='range')draw()});
+document.addEventListener('change',async e=>{if(e.target.id!=='photo'||!e.target.files[0])return;
+if((S.ph||[]).length>=12){warn('وصلتِ إلى 12 صورة. احذفي صورة لإضافة غيرها.');return}
+try{const im=await createImageBitmap(e.target.files[0]),r=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*r;c.height=im.height*r;c.getContext('2d').drawImage(im,0,0,c.width,c.height);(S.ph??=[]).push({d:DK(),src:c.toDataURL('image/jpeg',.7)});save();draw()}catch(x){warn('تعذّر فتح هذه الصورة.')}});
+document.addEventListener('change',async e=>{if(e.target.id==='bkf'&&e.target.files[0]){$('bk').value=await e.target.files[0].text();$('st').textContent='تم تحميل الملف، اضغطي استرجاع.'}});
+async function saveFile(name,data){const say=t=>{const e=$('st');if(e)e.textContent=t};
+try{if(window.claude?.use){const d=await window.claude.use('downloads');if(!d){say('تنزيل الملف غير متاح هنا، استخدمي «نسخ بياناتي».');return}await d.save({filename:name,data})}
+else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+say('تحققي من وجود الملف في التنزيلات.')}catch(e){say('لم يتم حفظ الملف، استخدمي «نسخ بياناتي».')}}
+boot();
+</script>
+</body>
+</html>
